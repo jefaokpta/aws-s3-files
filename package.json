@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "tamanho-midias": "node scripts/tamanho-midias.js"
+    "tamanho-midias": "node scripts/tamanho-midias.js",
+    "baixar-midias": "node scripts/baixar-midias.js"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.750.0"
