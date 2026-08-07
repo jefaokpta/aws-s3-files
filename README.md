@@ -6,6 +6,12 @@ Utilitários Node.js para trabalhar com arquivos no Amazon S3.
 
 - Node.js 18+
 - Credenciais AWS configuradas (variáveis `AWS_ACCESS_KEY_ID` / `AWS_SECRET_ACCESS_KEY`, profile em `~/.aws/credentials` ou IAM role)
+
+```
+[default]
+aws_access_key_id = SUA_KEY
+aws_secret_access_key = SUA_SECRET
+```
 - Região AWS via `AWS_REGION` ou `AWS_DEFAULT_REGION` (padrão: `us-east-1` se não definida)
 - Permissão IAM `s3:ListBucket` no bucket desejado
 
